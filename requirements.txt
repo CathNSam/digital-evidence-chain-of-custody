@@ -1,0 +1,21 @@
+# ── Core cryptography & PKI ───────────────────────────────────────────────────
+cryptography>=41.0.0
+asn1crypto>=1.5.1
+
+# ── PAdES signing (court-ready PDF output) ────────────────────────────────────
+pyHanko>=0.21.0
+pyhanko-certvalidator>=0.26.0
+reportlab>=4.0.0
+
+# ── Evidence intake & auto-scanning ───────────────────────────────────────────
+Pillow>=10.0.0                # EXIF / GPS extraction for .png .jpg .jpeg
+
+# ── Networking & UX ───────────────────────────────────────────────────────────
+requests>=2.31.0              # RFC 3161 TSA calls
+rich>=13.7.0                  # console tables, panels, colored output
+
+# ── Auth & secret storage ─────────────────────────────────────────────────────
+bcrypt>=4.0.0                 # hashed investigator PIN (hard-required for writes)
+keyring>=24.0.0               # OPTIONAL: OS keyring source for private-key passphrase
+                              # (env var EVD_KEY_PASSPHRASE and interactive prompt
+                              #  remain available if keyring is missing)

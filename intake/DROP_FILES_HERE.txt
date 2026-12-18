@@ -1,0 +1,7 @@
+DROP EVIDENCE FILES HERE
+========================
+Supported formats: .png  .jpg  .jpeg  .wav
+
+After placing files here, run:
+  python evidence_logger.py intake
+to see and log all pending files.
