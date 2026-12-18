@@ -142,6 +142,22 @@ Full usage, the `--from-record` batch spec, environment variables, and the stand
 
 ---
 
+## Application Screenshots
+
+### Dashboard
+![CLI Menu](docs/screenshots/cli-menu.png)
+
+### Evidence Intake
+![Evidence Intake](docs/screenshots/evidence-intake.png)
+
+### Evidence Verification
+![Integrity Verification](docs/screenshots/integrity-verif.png)
+
+### Audit Log
+![Reliability Engine](docs/screenshots/reliability-engine.png)
+
+---
+
 ## Security Limitations
 
 This project cannot securely erase secrets from memory due to Python runtime limitations, and root-level attackers remain out of scope. Timestamps are never marked legally trusted unless a real TSA token validates. See **[THREAT_MODEL.md](THREAT_MODEL.md)** for the full assets / attackers / invariants list and the memory-hygiene disclaimer.
